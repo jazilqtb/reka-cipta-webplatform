@@ -849,7 +849,7 @@ Contoh: `feature/E1-ENG-20-navbar-desktop`
 | `SUPABASE_SERVICE_KEY` | Service role untuk admin DB operations |
 | `ANTHROPIC_API_KEY` | Claude API key — proposal generation |
 | `RESEND_API_KEY` | Resend API key — email notifications |
-| `ALLOWED_ORIGINS` | Comma-separated: `https://reka-cipta.vercel.app,http://localhost:3000` |
+| `ALLOWED_ORIGINS` | Comma-separated: `https://www.rekaciptaindonesia.com,http://localhost:3000` |
 | `SENTRY_DSN` | Sentry DSN backend |
 | `ENVIRONMENT` | `staging` atau `production` |
 | `REVALIDATION_SECRET` | Sama dengan Next.js — untuk trigger cache invalidation |

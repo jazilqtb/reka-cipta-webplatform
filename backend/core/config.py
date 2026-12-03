@@ -11,10 +11,11 @@ class Settings(BaseSettings):
     REVALIDATION_SECRET: str = ""
     RESEND_API_KEY: str = ""
     ANTHROPIC_API_KEY: str = ""
-    # Default ke domain Vercel aktual saat ini (belum ada custom domain
-    # rekaciptaindonesia.com terpasang). Override via env var Railway
-    # kapan pun custom domain sudah live — tidak perlu ubah kode.
-    FRONTEND_URL: str = "https://reka-cipta-webplatform.vercel.app"
+    # Domain frontend produksi resmi (2026-11-30): domain Vercel lama
+    # (reka-cipta-webplatform.vercel.app) sudah dihapus; frontend live di
+    # https://www.rekaciptaindonesia.com. Override via env var Railway —
+    # tidak perlu ubah kode.
+    FRONTEND_URL: str = "https://www.rekaciptaindonesia.com"
 
     class Config:
         env_file = ".env"

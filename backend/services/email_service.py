@@ -78,7 +78,7 @@ class EmailService:
           {message.replace(chr(10), '<br>')}
         </blockquote>
         <hr>
-        <p style="color:#666;font-size:12px;">Pesan ini dikirim dari form kontak di rekaciptaindonesia.com/kontak</p>
+        <p style="color:#666;font-size:12px;">Pesan ini dikirim dari form kontak di www.rekaciptaindonesia.com/kontak</p>
         """
         try:
             response = resend.Emails.send({

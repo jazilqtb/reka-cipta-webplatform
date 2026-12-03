@@ -2,7 +2,7 @@
 // Epic 2 Slice 1 (E2-S1-FE-09) — Auto-generate /robots.txt.
 //
 // Konvensi Next.js App Router: file ini akan tersedia di
-// https://rekaciptaindonesia.com/robots.txt
+// https://www.rekaciptaindonesia.com/robots.txt
 //
 // Rule:
 // - Allow / dan semua halaman publik

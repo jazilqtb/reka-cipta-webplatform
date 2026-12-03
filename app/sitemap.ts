@@ -2,7 +2,7 @@
 // Epic 2 Slice 1 (E2-S1-FE-09) — Auto-generate /sitemap.xml.
 //
 // Konvensi Next.js App Router: tersedia di
-// https://rekaciptaindonesia.com/sitemap.xml
+// https://www.rekaciptaindonesia.com/sitemap.xml
 //
 // PENTING: Hanya cantumkan halaman yang BENAR-BENAR ada agar
 // Google tidak menurunkan trust karena 404. Tambahkan URL baru

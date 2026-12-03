@@ -32,6 +32,12 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+# Template env tidak berisi rahasia dan wajib ter-commit (docs/project/08 §1,
+# CLAUDE.md §10) — tanpa negasi ini, pola .env* di atas menyembunyikannya
+# dari Git (ditemukan saat migrasi domain 2026-11-30: perubahan template
+# tidak pernah sampai ke repo).
+!.env.local.example
+!backend/.env.example
 
 # vercel
 .vercel
